@@ -205,3 +205,6 @@ Changes: snelweg page got a "wie moet je bellen" table up top, a Rijkswaterstaat
 
 ## 2026-11-26 (2) – cost pages, Amsterdam, homepage, EV
 /tarieven/ title no longer duplicates the kennisbank "Wat kost een sleepdienst?" title (now "Tarieven: auto slepen kosten bij Faster"); added what's included (no voorrijkosten, btw, no stalling when direct), situation table without amounts, 4 FAQ (per km, voorrijkosten, BE/DE). goedkope-sleepdienst: own-actions list + FAQ. Amsterdam: Noord (tunnels, no pont), Oost/IJburg, Nieuw-West, hospitals/P+R, milieuzone + 3 FAQ; removed duplicated A10 paragraph. Homepage: title/description, "sleepdienst, takeldienst of berging?" section, 2 FAQ. EV page: neutral without power (rolplaten), 12V battery, stuck charge cable, destination, heavy models + 4 FAQ.
+
+## 2026-11-26 (3) – Rotterdam, Den Haag, Dordrecht
+Mobile/real queries: sleepwagen rotterdam (~14), sleepdienst rotterdam zuid, sleepdienst laak (~15), bergingsbedrijf den haag (~47 desktop), bergingsbedrijf dordrecht (~12). Rotterdam: Zuid + Prins Alexander/Noord sections, "sleepwagen bellen" paragraph replacing duplicate Botlek paragraph, 2 FAQ. Den Haag: Laak/Binckhorst, Escamp, hospitals, berging section, 2 FAQ. Dordrecht: berging by the water, Biesbosch dike roads, hospital/station, 2 FAQ.
