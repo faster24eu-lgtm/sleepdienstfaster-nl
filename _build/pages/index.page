@@ -1,5 +1,5 @@
-title: Sleepdienst 24/7 heel NL | ±30 min, prijs vooraf
-description: Auto pech of stilgevallen? Faster sleept 24/7 in heel Nederland. Vaak ±30 min ter plaatse, vaste prijs vooraf, geen abonnement. Bel nu.
+title: Sleepdienst 24/7 in heel Nederland | Prijs vooraf | Faster
+description: Sleepdienst nodig? Faster sleept auto's, bestelbussen en elektrische auto's 24/7 in heel Nederland. Vaak ±30 min ter plaatse, prijs vooraf, geen abonnement.
 label: Home
 template: raw
 eyebrow: Sleepdienst &middot; pechhulp &middot; heel Nederland
@@ -33,14 +33,26 @@ reviews: 2
 <div class="prose"><p>De meeste ritten rijden we in de Randstad: in <a href="{{R}}sleepdienst/rotterdam/">Rotterdam</a> en de <a href="{{R}}sleepdienst/botlek-maasvlakte/">haven (Botlek/Maasvlakte)</a>, <a href="{{R}}sleepdienst/amsterdam/">Amsterdam</a>, <a href="{{R}}sleepdienst/den-haag/">Den Haag</a>, <a href="{{R}}sleepdienst/utrecht/">Utrecht</a>, <a href="{{R}}sleepdienst/delft/">Delft</a> en <a href="{{R}}sleepdienst/leiden/">Leiden</a>. In Brabant en Limburg zijn we vaak in <a href="{{R}}sleepdienst/eindhoven/">Eindhoven</a>, <a href="{{R}}sleepdienst/breda/">Breda</a>, <a href="{{R}}sleepdienst/tilburg/">Tilburg</a>, <a href="{{R}}sleepdienst/den-bosch/">Den Bosch</a> en <a href="{{R}}sleepdienst/maastricht/">Maastricht</a>. Ook in <a href="{{R}}sleepdienst/amersfoort/">Amersfoort</a>, <a href="{{R}}sleepdienst/nijmegen/">Nijmegen</a>, <a href="{{R}}sleepdienst/groningen/">Groningen</a>, <a href="{{R}}sleepdienst/zwolle/">Zwolle</a>, <a href="{{R}}sleepdienst/alkmaar/">Alkmaar</a>, <a href="{{R}}sleepdienst/terneuzen/">Terneuzen</a>, <a href="{{R}}sleepdienst/barendrecht/">Barendrecht</a>, <a href="{{R}}sleepdienst/tiel/">Tiel</a> en <a href="{{R}}sleepdienst/roermond/">Roermond</a> kunt u ons bellen. Staat uw plaats er niet bij? Deel uw locatie, dan regelen we een <a href="{{R}}diensten/sleepdienst-in-de-buurt/">sleepdienst in de buurt</a>. Voor vrachtwagens en bussen is er de <a href="{{R}}diensten/vrachtwagen-slepen/">vrachtwagen sleepdienst</a>.</p>
 <p><a class="btn btn-dark" href="{{R}}sleepdienst/">Alle plaatsen per provincie</a></p></div>
 </div></section>
-<section class="section white"><div class="container two-col"><div class="prose">
+<section class="section white"><div class="container narrow prose">
+<span class="eyebrow">Sleepdienst, takeldienst of berging?</span>
+<h2>Welke hulp heeft u nodig?</h2>
+<p>Mensen gebruiken verschillende woorden voor hetzelfde. Een <strong>sleepdienst</strong>, een <strong>takeldienst</strong> en een <strong>autoberger</strong> halen allemaal een auto op die niet meer rijdt. Het verschil zit in de situatie, niet in het woord dat u gebruikt.</p>
+<ul>
+<li><strong>De auto rijdt niet meer, maar staat gewoon op straat, op een parkeerplaats of op de vluchtstrook.</strong> Dan is het een sleeprit: de auto gaat op het plateau en naar de garage of naar huis. Zie <a href="{{R}}diensten/sleepdienst/">auto slepen</a>.</li>
+<li><strong>De auto staat in de berm, in een sloot of is beschadigd na een aanrijding.</strong> Dan is het een berging, soms met een lier. Zie <a href="{{R}}diensten/berging/">berging</a> en <a href="{{R}}diensten/ongeval/">hulp na een ongeval</a>.</li>
+<li><strong>De auto start niet, maar er is verder niets aan de hand.</strong> Vaak is het een lege accu of een lekke band. Dan kijken we eerst of het ter plaatse op te lossen is: <a href="{{R}}diensten/pechhulp/">pechhulp</a>.</li>
+<li><strong>Er is geen haast.</strong> Een auto die naar de sloop, een koper of een nieuw adres moet, brengen we op een afgesproken tijd: <a href="{{R}}diensten/autotransport/">autotransport</a>.</li>
+</ul>
+<p>Twijfelt u? Bel en zeg wat er aan de hand is. Wij kiezen de wagen die erbij past, en u hoort de prijs voordat er iemand vertrekt.</p>
+</div></section>
+<section class="section"><div class="container two-col"><div class="prose">
 <span class="eyebrow">Geen spoed?</span>
 <h2>Vraag een vaste prijs aan</h2>
 <p>Moet een auto die niet meer rijdt naar de garage, de sloop of een nieuwe eigenaar? Vul het formulier in, dan krijgt u snel een prijs.</p>
 <p>Voor spoed: bel ons. Dat is altijd sneller.</p>
 </div><div>{{FORM}}</div></div></section>
 
-<section class="section"><div class="container"><div class="section-head"><div><span class="eyebrow">Meer weten</span><h2>Praktische informatie</h2></div></div>
+<section class="section white"><div class="container"><div class="section-head"><div><span class="eyebrow">Meer weten</span><h2>Praktische informatie</h2></div></div>
 <div class="prose">
 <p>Lees meer over specifieke situaties: <a href="{{R}}kennisbank/pech-op-de-snelweg/">pech op de snelweg</a>, <a href="{{R}}kennisbank/accu-leeg/">accu leeg</a>, <a href="{{R}}kennisbank/lekke-band/">lekke band</a>, <a href="{{R}}kennisbank/verkeerd-getankt/">verkeerd getankt</a>, <a href="{{R}}kennisbank/na-een-aanrijding/">na een aanrijding</a> of <a href="{{R}}kennisbank/sleepdienst-zonder-abonnement/">sleepdienst zonder abonnement</a> of <a href="{{R}}kennisbank/wat-kost-een-sleepdienst/">wat een sleepdienst kost</a>.</p>
 <p>Ook voor <a href="{{R}}diensten/elektrische-auto-slepen/">elektrische auto’s</a>, <a href="{{R}}diensten/bestelbus-slepen/">bestelbussen</a>, <a href="{{R}}diensten/berging/">berging</a> en <a href="{{R}}diensten/autotransport/">autotransport</a> kunt u bij ons terecht.</p>
@@ -56,5 +68,9 @@ V: Waar brengen jullie mijn auto naartoe?
 A: Waar u wilt: uw eigen garage, uw huis, de dealer, een schadebedrijf of een ander adres. U kiest de bestemming.
 V: Kunnen jullie ook een bestelbus of elektrische auto slepen?
 A: Ja. Wij slepen personenauto's, bestelbussen en elektrische auto's, altijd op het plateau.
+V: Wat is het verschil tussen een sleepdienst en een takeldienst?
+A: In de praktijk niets: beide halen een auto op die niet meer rijdt. Wij zetten de auto altijd op een plateauwagen, zodat hij niet met de wielen over de weg gaat.
+V: Wat doe ik bij pech op de snelweg?
+A: Ga eerst achter de vangrail staan. Staat de auto op een rijstrook, bel dan 112 of Rijkswaterstaat (0800-8002). Staat u veilig, bel dan ons. Lees het stappenplan bij pech op de snelweg.
 V: Zijn jullie ook 's nachts en in het weekend bereikbaar?
 A: Ja, 24 uur per dag, 7 dagen per week, ook op feestdagen.
