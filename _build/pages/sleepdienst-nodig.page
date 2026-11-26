@@ -135,7 +135,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offse
 
 <header>
   <div class="wrap">
-    <a class="brand" href="{{R}}"><img src="{{R}}assets/img/faster-truck.png" width="145" height="48" alt=""><span><small>SLEEPDIENST</small><strong>FASTER</strong></span></a>
+    <a class="brand" href="{{R}}"><img src="{{R}}assets/img/faster-truck.png" width="145" height="48" alt="Sleepdienst Faster logo"><span><small>SLEEPDIENST</small><strong>FASTER</strong></span></a>
     <a class="hcall" href="{{PHONE_HREF}}">0970 1022 9095</a>
   </div>
 </header>

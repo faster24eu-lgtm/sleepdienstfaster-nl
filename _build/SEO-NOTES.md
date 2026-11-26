@@ -208,3 +208,6 @@ Changes: snelweg page got a "wie moet je bellen" table up top, a Rijkswaterstaat
 
 ## 2026-11-26 (3) – Rotterdam, Den Haag, Dordrecht
 Mobile/real queries: sleepwagen rotterdam (~14), sleepdienst rotterdam zuid, sleepdienst laak (~15), bergingsbedrijf den haag (~47 desktop), bergingsbedrijf dordrecht (~12). Rotterdam: Zuid + Prins Alexander/Noord sections, "sleepwagen bellen" paragraph replacing duplicate Botlek paragraph, 2 FAQ. Den Haag: Laak/Binckhorst, Escamp, hospitals, berging section, 2 FAQ. Dordrecht: berging by the water, Biesbosch dike roads, hospital/station, 2 FAQ.
+
+## 2026-11-26 (4) – technical SEO audit
+Audit of all built pages: titles 30-60, descriptions 110-160, 1 h1, canonical = own URL, lang nl, img alt+size, OG, JSON-LD parses, sitemap = indexable pages. Fixed: 4 titles >60, 3 short descriptions, logo alt on /sleepdienst-nodig/, sitemap lastmod now per page (git date of source, today if dirty) instead of build date for all, WebSite schema (site name) on home, @id+logo on AutomotiveBusiness, JS http->https fallback. OPEN: GitHub Pages "Enforce HTTPS" is off, http:// serves 200 (owner must tick it in repo Settings > Pages).

@@ -374,7 +374,7 @@ sub crumbs {
 sub business_ld {
   my $p = shift;
   my $area = ($p->{kind} // '') eq 'city' ? '{"@type":"City","name":"' . jstr($p->{label}) . '"}' : '{"@type":"Country","name":"Nederland"}';
-  return qq{<script type="application/ld+json">{"\@context":"https://schema.org","\@type":"AutomotiveBusiness","name":"$NAME","url":"$BASE/","telephone":"+3197010229095","image":"$BASE/assets/img/faster-road-transport.jpg","priceRange":"€€","openingHours":"Mo-Su 00:00-23:59","areaServed":$area}</script>};
+  return qq{<script type="application/ld+json">{"\@context":"https://schema.org","\@type":"AutomotiveBusiness","\@id":"$BASE/#business","name":"$NAME","url":"$BASE/","logo":"$BASE/assets/img/faster-truck.png","telephone":"+3197010229095","image":"$BASE/assets/img/faster-road-transport.jpg","priceRange":"€€","openingHours":"Mo-Su 00:00-23:59","areaServed":$area}</script>};
 }
 
 my $LOGO = '<a class="brand" href="{{R}}"><img src="{{R}}assets/img/faster-truck.png" alt="Sleepdienst Faster logo" width="145" height="48"><span class="brand-text"><small>SLEEPDIENST</small><strong>FASTER</strong></span></a>';
@@ -416,6 +416,8 @@ for my $out (sort keys %P) {
   my ($crumb_html, $crumb_ld) = crumbs($p);
   my $faq_ld = @faq ? '<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[' . join(',', map { '{"@type":"Question","name":"' . jstr($_->[0]) . '","acceptedAnswer":{"@type":"Answer","text":"' . jstr($_->[1]) . '"}}' } @faq) . ']}</script>' : '';
   my $biz = ($p->{url} eq "" || $p->{url} eq "contact/" || ($p->{kind} // '') eq 'city') ? business_ld($p) : '';
+  # Site name in Google results (2026-11-26).
+  $biz .= qq{<script type="application/ld+json">{"\@context":"https://schema.org","\@type":"WebSite","\@id":"$BASE/#website","name":"$NAME","alternateName":"Faster","url":"$BASE/","inLanguage":"nl-NL"}</script>} if $p->{url} eq "";
   my $robots = $PREVIEW || ($p->{robots} // '') eq 'noindex' ? '<meta name="robots" content="noindex, nofollow">' : '';
   my $canon = "$BASE/$p->{url}";
   my $title = esc($p->{title});
@@ -444,6 +446,7 @@ for my $out (sort keys %P) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>if(location.protocol==="http:"&&location.hostname==="sleepdienstfaster.nl")location.replace("https:"+location.href.slice(5))</script>
 <title>$title</title>
 <meta name="description" content="$desc">
 $robots
@@ -634,7 +637,12 @@ print $sm qq{<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.s
 my @t = localtime; my $TODAY = sprintf '%04d-%02d-%02d', $t[5]+1900, $t[4]+1, $t[3];
 for my $p (sort { $a->{url} cmp $b->{url} } values %P) {
   next if $p->{out} eq '404.html' || ($p->{sitemap} // '') eq 'no';
-  print $sm "  <url><loc>$BASE/$p->{url}</loc><lastmod>$TODAY</lastmod></url>\n";
+  # lastmod = last commit of the page source, or today if it has uncommitted changes (2026-11-26).
+  my $src = $p->{src};
+  my $d = `git log -1 --format=%cs -- "$src"`; chomp $d;
+  my $dirty = system(qq{git diff --quiet HEAD -- "$src"}) != 0;
+  $d = $TODAY if $dirty || $d !~ /^\d{4}-\d\d-\d\d$/;
+  print $sm "  <url><loc>$BASE/$p->{url}</loc><lastmod>$d</lastmod></url>\n";
 }
 print $sm "</urlset>\n"; close $sm;
 
