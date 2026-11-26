@@ -220,3 +220,11 @@ google.nl top 10 "sleepdienst amsterdam": exact-match local domains (sleepdienst
 - Added 3 local paragraphs + 2 FAQ to tiel, veenendaal, delft, maastricht, rijswijk, den-bosch, roosendaal, zoetermeer: unique 49–54% → 60–62%, max overlap with any other town 14–17%.
 - Remaining shared text on town pages is the common blocks (steps, what-to-tell-us lists).
 - Note: when inserting text with perl, write non-ASCII as HTML entities (&euml;) to avoid double-encoding the .page files.
+
+## 2026-11-26 — je instead of u, cost pages, bergingsbedrijf
+- Owner: "u is too formal for NL people". Whole site (pages, city_text.tsv, build.pl templates) switched from u/uw to je. Write all new text with je/je auto.
+- Cost cannibalisation ("auto slepen kosten" spread over 10 pages, "goedkoop auto slepen" over 12):
+  /tarieven/ = target for "auto slepen kosten" (title/H1), /kennisbank/goedkope-sleepdienst/ = "goedkoop auto slepen",
+  /kennisbank/wat-kost-een-sleepdienst/ = "wat kost een sleepdienst" (no "auto slepen" in its description).
+  Body links to tarieven now use anchor "auto slepen kosten"; town FAQ "Wat kost..." links to tarieven, "Zoek je een goedkope..." links to the goedkoop page.
+- Leiden, Dordrecht, Tilburg, Zwolle ranked ~9-12 for "bergingsbedrijf <town>": titles now "Sleepdienst en berging <town>", descriptions mention bergingsbedrijf, + berging paragraph and FAQ (Dordrecht already had them).

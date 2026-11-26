@@ -5,8 +5,8 @@ template: raw
 eyebrow: Sleepdienst &middot; pechhulp &middot; heel Nederland
 h1: Sleepdienst nodig?
 h1b: Wij zijn er snel.
-sub: Auto stuk of pech onderweg? Wij staan 24/7 voor u klaar.
-intro: Niemand staat graag stil langs de weg. Faster haalt uw auto of bestelbus op en brengt hem naar uw garage, naar huis of naar elk ander adres. Bij spoed zijn we vaak binnen 30 minuten bij u, en u hoort vooraf een vaste, scherpe prijs. Geen abonnement, geen verrassingen achteraf.
+sub: Auto stuk of pech onderweg? Wij staan 24/7 voor je klaar.
+intro: Niemand staat graag stil langs de weg. Faster haalt je auto of bestelbus op en brengt hem naar je garage, naar huis of naar elk ander adres. Bij spoed zijn we vaak binnen 30 minuten bij je, en je hoort vooraf een vaste, scherpe prijs. Geen abonnement, geen verrassingen achteraf.
 reviews: 2
 ===MAIN===
 {{HERO}}
@@ -19,58 +19,58 @@ reviews: 2
 <section class="section white"><div class="container two-col"><div class="prose">
 <span class="eyebrow">Waarom Faster?</span>
 <h2>Een sleepdienst die doet wat hij belooft</h2>
-<p><strong>Snel bij u.</strong> Stilstaan langs de weg is vervelend en soms gevaarlijk. Daarom rijden we bij spoed meteen. Vaak zijn we binnen 30 minuten ter plaatse.</p>
-<p><strong>Scherpe, vaste prijs.</strong> Veel sleepdiensten noemen pas een bedrag als de wagen er al staat. Bij ons hoort u de prijs aan de telefoon, voordat er iemand vertrekt. Hoe de prijs is opgebouwd, leest u bij <a href="{{R}}tarieven/">tarieven</a>.</p>
-<p><strong>Geen abonnement nodig.</strong> Geen lidmaatschap, geen pechhulppas. U betaalt per rit, alleen als u ons nodig heeft.</p>
-<p><strong>U kiest waar de auto naartoe gaat.</strong> Naar uw eigen garage, naar huis, naar de dealer of naar een schadebedrijf. Wij slepen niet automatisch naar een terrein waar u daarna opnieuw voor moet betalen.</p>
+<p><strong>Snel bij je.</strong> Stilstaan langs de weg is vervelend en soms gevaarlijk. Daarom rijden we bij spoed meteen. Vaak zijn we binnen 30 minuten ter plaatse.</p>
+<p><strong>Scherpe, vaste prijs.</strong> Veel sleepdiensten noemen pas een bedrag als de wagen er al staat. Bij ons hoor je de prijs aan de telefoon, voordat er iemand vertrekt. Hoe de prijs is opgebouwd, lees je bij <a href="{{R}}tarieven/">auto slepen kosten</a>.</p>
+<p><strong>Geen abonnement nodig.</strong> Geen lidmaatschap, geen pechhulppas. Je betaalt per rit, alleen als je ons nodig hebt.</p>
+<p><strong>Je kiest waar de auto naartoe gaat.</strong> Naar je eigen garage, naar huis, naar de dealer of naar een schadebedrijf. Wij slepen niet automatisch naar een terrein waar je daarna opnieuw voor moet betalen.</p>
 <p><strong>Auto&rsquo;s, bestelbussen en elektrische auto&rsquo;s.</strong> Alles gaat bij ons op het plateau. Niets sleept over de weg, dus geen extra schade aan de versnellingsbak of de elektromotor.</p>
 </div><aside class="side">
 <div class="price-card"><span>Sleepdienst</span><strong>Prijs vooraf</strong><p>Vaste prijs vooraf. Bij spoed vaak binnen 30 minuten ter plaatse.</p><a class="btn btn-dark" href="{{PHONE_HREF}}">Bel {{PHONE}}</a></div>
 </aside></div></section>
 {{GALLERY}}
 {{REVIEWS}}
-<section class="section"><div class="container"><div class="section-head"><div><span class="eyebrow">Werkgebied</span><h2>Waar heeft u pech?</h2></div><p>Wij slepen in heel Nederland. Staat uw plaats er niet bij? Bel gewoon.</p></div>
-<div class="prose"><p>De meeste ritten rijden we in de Randstad: in <a href="{{R}}sleepdienst/rotterdam/">Rotterdam</a> en de <a href="{{R}}sleepdienst/botlek-maasvlakte/">haven (Botlek/Maasvlakte)</a>, <a href="{{R}}sleepdienst/amsterdam/">Amsterdam</a>, <a href="{{R}}sleepdienst/den-haag/">Den Haag</a>, <a href="{{R}}sleepdienst/utrecht/">Utrecht</a>, <a href="{{R}}sleepdienst/delft/">Delft</a> en <a href="{{R}}sleepdienst/leiden/">Leiden</a>. In Brabant en Limburg zijn we vaak in <a href="{{R}}sleepdienst/eindhoven/">Eindhoven</a>, <a href="{{R}}sleepdienst/breda/">Breda</a>, <a href="{{R}}sleepdienst/tilburg/">Tilburg</a>, <a href="{{R}}sleepdienst/den-bosch/">Den Bosch</a> en <a href="{{R}}sleepdienst/maastricht/">Maastricht</a>. Ook in <a href="{{R}}sleepdienst/amersfoort/">Amersfoort</a>, <a href="{{R}}sleepdienst/nijmegen/">Nijmegen</a>, <a href="{{R}}sleepdienst/groningen/">Groningen</a>, <a href="{{R}}sleepdienst/zwolle/">Zwolle</a>, <a href="{{R}}sleepdienst/alkmaar/">Alkmaar</a>, <a href="{{R}}sleepdienst/terneuzen/">Terneuzen</a>, <a href="{{R}}sleepdienst/barendrecht/">Barendrecht</a>, <a href="{{R}}sleepdienst/tiel/">Tiel</a> en <a href="{{R}}sleepdienst/roermond/">Roermond</a> kunt u ons bellen. Staat uw plaats er niet bij? Deel uw locatie, dan regelen we een <a href="{{R}}diensten/sleepdienst-in-de-buurt/">sleepdienst in de buurt</a>. Voor vrachtwagens en bussen is er de <a href="{{R}}diensten/vrachtwagen-slepen/">vrachtwagen sleepdienst</a>.</p>
+<section class="section"><div class="container"><div class="section-head"><div><span class="eyebrow">Werkgebied</span><h2>Waar heb je pech?</h2></div><p>Wij slepen in heel Nederland. Staat je plaats er niet bij? Bel gewoon.</p></div>
+<div class="prose"><p>De meeste ritten rijden we in de Randstad: in <a href="{{R}}sleepdienst/rotterdam/">Rotterdam</a> en de <a href="{{R}}sleepdienst/botlek-maasvlakte/">haven (Botlek/Maasvlakte)</a>, <a href="{{R}}sleepdienst/amsterdam/">Amsterdam</a>, <a href="{{R}}sleepdienst/den-haag/">Den Haag</a>, <a href="{{R}}sleepdienst/utrecht/">Utrecht</a>, <a href="{{R}}sleepdienst/delft/">Delft</a> en <a href="{{R}}sleepdienst/leiden/">Leiden</a>. In Brabant en Limburg zijn we vaak in <a href="{{R}}sleepdienst/eindhoven/">Eindhoven</a>, <a href="{{R}}sleepdienst/breda/">Breda</a>, <a href="{{R}}sleepdienst/tilburg/">Tilburg</a>, <a href="{{R}}sleepdienst/den-bosch/">Den Bosch</a> en <a href="{{R}}sleepdienst/maastricht/">Maastricht</a>. Ook in <a href="{{R}}sleepdienst/amersfoort/">Amersfoort</a>, <a href="{{R}}sleepdienst/nijmegen/">Nijmegen</a>, <a href="{{R}}sleepdienst/groningen/">Groningen</a>, <a href="{{R}}sleepdienst/zwolle/">Zwolle</a>, <a href="{{R}}sleepdienst/alkmaar/">Alkmaar</a>, <a href="{{R}}sleepdienst/terneuzen/">Terneuzen</a>, <a href="{{R}}sleepdienst/barendrecht/">Barendrecht</a>, <a href="{{R}}sleepdienst/tiel/">Tiel</a> en <a href="{{R}}sleepdienst/roermond/">Roermond</a> kun je ons bellen. Staat je plaats er niet bij? Deel je locatie, dan regelen we een <a href="{{R}}diensten/sleepdienst-in-de-buurt/">sleepdienst in de buurt</a>. Voor vrachtwagens en bussen is er de <a href="{{R}}diensten/vrachtwagen-slepen/">vrachtwagen sleepdienst</a>.</p>
 <p><a class="btn btn-dark" href="{{R}}sleepdienst/">Alle plaatsen per provincie</a></p></div>
 </div></section>
 <section class="section white"><div class="container narrow prose">
 <span class="eyebrow">Sleepdienst, takeldienst of berging?</span>
-<h2>Welke hulp heeft u nodig?</h2>
-<p>Mensen gebruiken verschillende woorden voor hetzelfde. Een <strong>sleepdienst</strong>, een <strong>takeldienst</strong> en een <strong>autoberger</strong> halen allemaal een auto op die niet meer rijdt. Het verschil zit in de situatie, niet in het woord dat u gebruikt.</p>
+<h2>Welke hulp heb je nodig?</h2>
+<p>Mensen gebruiken verschillende woorden voor hetzelfde. Een <strong>sleepdienst</strong>, een <strong>takeldienst</strong> en een <strong>autoberger</strong> halen allemaal een auto op die niet meer rijdt. Het verschil zit in de situatie, niet in het woord dat je gebruikt.</p>
 <ul>
 <li><strong>De auto rijdt niet meer, maar staat gewoon op straat, op een parkeerplaats of op de vluchtstrook.</strong> Dan is het een sleeprit: de auto gaat op het plateau en naar de garage of naar huis. Zie <a href="{{R}}diensten/sleepdienst/">auto slepen</a>.</li>
 <li><strong>De auto staat in de berm, in een sloot of is beschadigd na een aanrijding.</strong> Dan is het een berging, soms met een lier. Zie <a href="{{R}}diensten/berging/">berging</a> en <a href="{{R}}diensten/ongeval/">hulp na een ongeval</a>.</li>
 <li><strong>De auto start niet, maar er is verder niets aan de hand.</strong> Vaak is het een lege accu of een lekke band. Dan kijken we eerst of het ter plaatse op te lossen is: <a href="{{R}}diensten/pechhulp/">pechhulp</a>.</li>
 <li><strong>Er is geen haast.</strong> Een auto die naar de sloop, een koper of een nieuw adres moet, brengen we op een afgesproken tijd: <a href="{{R}}diensten/autotransport/">autotransport</a>.</li>
 </ul>
-<p>Twijfelt u? Bel en zeg wat er aan de hand is. Wij kiezen de wagen die erbij past, en u hoort de prijs voordat er iemand vertrekt.</p>
+<p>Twijfel je? Bel en zeg wat er aan de hand is. Wij kiezen de wagen die erbij past, en je hoort de prijs voordat er iemand vertrekt.</p>
 </div></section>
 <section class="section"><div class="container two-col"><div class="prose">
 <span class="eyebrow">Geen spoed?</span>
 <h2>Vraag een vaste prijs aan</h2>
-<p>Moet een auto die niet meer rijdt naar de garage, de sloop of een nieuwe eigenaar? Vul het formulier in, dan krijgt u snel een prijs.</p>
+<p>Moet een auto die niet meer rijdt naar de garage, de sloop of een nieuwe eigenaar? Vul het formulier in, dan krijg je snel een prijs.</p>
 <p>Voor spoed: bel ons. Dat is altijd sneller.</p>
 </div><div>{{FORM}}</div></div></section>
 
 <section class="section white"><div class="container"><div class="section-head"><div><span class="eyebrow">Meer weten</span><h2>Praktische informatie</h2></div></div>
 <div class="prose">
 <p>Lees meer over specifieke situaties: <a href="{{R}}kennisbank/pech-op-de-snelweg/">pech op de snelweg</a>, <a href="{{R}}kennisbank/accu-leeg/">accu leeg</a>, <a href="{{R}}kennisbank/lekke-band/">lekke band</a>, <a href="{{R}}kennisbank/verkeerd-getankt/">verkeerd getankt</a>, <a href="{{R}}kennisbank/na-een-aanrijding/">na een aanrijding</a> of <a href="{{R}}kennisbank/sleepdienst-zonder-abonnement/">sleepdienst zonder abonnement</a> of <a href="{{R}}kennisbank/wat-kost-een-sleepdienst/">wat een sleepdienst kost</a>.</p>
-<p>Ook voor <a href="{{R}}diensten/elektrische-auto-slepen/">elektrische auto’s</a>, <a href="{{R}}diensten/bestelbus-slepen/">bestelbussen</a>, <a href="{{R}}diensten/berging/">berging</a> en <a href="{{R}}diensten/autotransport/">autotransport</a> kunt u bij ons terecht.</p>
+<p>Ook voor <a href="{{R}}diensten/elektrische-auto-slepen/">elektrische auto’s</a>, <a href="{{R}}diensten/bestelbus-slepen/">bestelbussen</a>, <a href="{{R}}diensten/berging/">berging</a> en <a href="{{R}}diensten/autotransport/">autotransport</a> kun je bij ons terecht.</p>
 </div></div></section>
 ===FAQ===
 V: Hoe snel is de sleepdienst bij mij?
-A: Bij spoed zijn we vaak binnen 30 minuten ter plaatse. Dat hangt af van waar u staat en van het verkeer. Bij het bellen hoort u hoe snel we er kunnen zijn.
+A: Bij spoed zijn we vaak binnen 30 minuten ter plaatse. Dat hangt af van waar je staat en van het verkeer. Bij het bellen hoor je hoe snel we er kunnen zijn.
 V: Wat kost een sleepdienst bij Faster?
-A: De precieze prijs hangt af van de afstand, het voertuig en het tijdstip. U hoort de prijs altijd vooraf, voordat de sleepwagen vertrekt.
+A: De precieze prijs hangt af van de afstand, het voertuig en het tijdstip. Je hoort de prijs altijd vooraf, voordat de sleepwagen vertrekt.
 V: Heb ik een abonnement of lidmaatschap nodig?
-A: Nee. U betaalt per rit. U belt ons alleen als u ons nodig heeft, zonder pechhulppas of contract.
+A: Nee. Je betaalt per rit. Je belt ons alleen als je ons nodig hebt, zonder pechhulppas of contract.
 V: Waar brengen jullie mijn auto naartoe?
-A: Waar u wilt: uw eigen garage, uw huis, de dealer, een schadebedrijf of een ander adres. U kiest de bestemming.
+A: Waar je wilt: je eigen garage, je huis, de dealer, een schadebedrijf of een ander adres. Je kiest de bestemming.
 V: Kunnen jullie ook een bestelbus of elektrische auto slepen?
 A: Ja. Wij slepen personenauto's, bestelbussen en elektrische auto's, altijd op het plateau.
 V: Wat is het verschil tussen een sleepdienst en een takeldienst?
 A: In de praktijk niets: beide halen een auto op die niet meer rijdt. Wij zetten de auto altijd op een plateauwagen, zodat hij niet met de wielen over de weg gaat.
 V: Wat doe ik bij pech op de snelweg?
-A: Ga eerst achter de vangrail staan. Staat de auto op een rijstrook, bel dan 112 of Rijkswaterstaat (0800-8002). Staat u veilig, bel dan ons. Lees het stappenplan bij pech op de snelweg.
+A: Ga eerst achter de vangrail staan. Staat de auto op een rijstrook, bel dan 112 of Rijkswaterstaat (0800-8002). Sta je veilig, bel dan ons. Lees het stappenplan bij pech op de snelweg.
 V: Zijn jullie ook 's nachts en in het weekend bereikbaar?
 A: Ja, 24 uur per dag, 7 dagen per week, ook op feestdagen.

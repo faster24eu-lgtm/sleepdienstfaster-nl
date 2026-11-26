@@ -6,25 +6,25 @@ lead: <p>Faster is een sleepdienst. Wij slepen auto&rsquo;s en bestelbussen, hel
 ===MAIN===
 <section class="section"><div class="container">{{LIST:dienst}}</div></section>
 <section class="section white"><div class="container"><div class="prose">
-<h2>Welke dienst heeft u nodig?</h2>
-<p>U hoeft niet te weten hoe het heet. Zeg aan de telefoon wat er aan de hand is en waar u staat. Wij kiezen de wagen die erbij past. Deze tabel helpt als u vooraf wilt lezen.</p>
+<h2>Welke dienst heb je nodig?</h2>
+<p>Je hoeft niet te weten hoe het heet. Zeg aan de telefoon wat er aan de hand is en waar je staat. Wij kiezen de wagen die erbij past. Deze tabel helpt als je vooraf wilt lezen.</p>
 <div class="table-wrap"><table>
 <tr><th>Wat is er gebeurd?</th><th>Wat wij doen</th></tr>
-<tr><td>De auto start niet, de accu is leeg of u heeft een lekke band</td><td>Eerst kijken of het ter plaatse op te lossen is: <a href="{{R}}diensten/pechhulp/">pechhulp</a>. Lukt dat niet, dan gaat de auto mee.</td></tr>
-<tr><td>De auto rijdt niet meer en moet naar de garage</td><td><a href="{{R}}diensten/sleepdienst/">Auto slepen</a> op een plateauwagen, naar de garage of het adres dat u kiest.</td></tr>
+<tr><td>De auto start niet, de accu is leeg of je hebt een lekke band</td><td>Eerst kijken of het ter plaatse op te lossen is: <a href="{{R}}diensten/pechhulp/">pechhulp</a>. Lukt dat niet, dan gaat de auto mee.</td></tr>
+<tr><td>De auto rijdt niet meer en moet naar de garage</td><td><a href="{{R}}diensten/sleepdienst/">Auto slepen</a> op een plateauwagen, naar de garage of het adres dat je kiest.</td></tr>
 <tr><td>Een aanrijding, of de auto staat in de berm of een sloot</td><td><a href="{{R}}diensten/ongeval/">Hulp na een ongeval</a> of <a href="{{R}}diensten/berging/">berging</a>. Bij gewonden eerst 112.</td></tr>
 <tr><td>Een elektrische auto, hybride of automaat</td><td>Altijd op het plateau, nooit aan een stang: <a href="{{R}}diensten/elektrische-auto-slepen/">elektrische auto slepen</a>.</td></tr>
 <tr><td>Een bestelbus tot 3.500 kilo</td><td><a href="{{R}}diensten/bestelbus-slepen/">Bestelbus slepen</a>. Zeg of er lading in zit.</td></tr>
 <tr><td>Een vrachtwagen, trekker of oplegger</td><td>Een zware wagen: <a href="{{R}}diensten/vrachtwagen-slepen/">vrachtwagen slepen</a>.</td></tr>
 <tr><td>Een camper of caravan</td><td><a href="{{R}}diensten/camper-caravan-transport/">Camper- en caravantransport</a>. Noem de lengte en het gewicht.</td></tr>
 <tr><td>Geen haast: een auto kopen, verkopen of verhuizen</td><td><a href="{{R}}diensten/autotransport/">Autotransport</a> op een afgesproken dag, of de <a href="{{R}}diensten/autoambulance/">autoambulance</a> voor een auto zonder kenteken of APK.</td></tr>
-<tr><td>U weet niet wie er in deze plaats rijdt</td><td>Deel uw locatie. Wij regelen de dichtstbijzijnde wagen: <a href="{{R}}diensten/sleepdienst-in-de-buurt/">sleepdienst in de buurt</a>.</td></tr>
+<tr><td>Je weet niet wie er in deze plaats rijdt</td><td>Deel je locatie. Wij regelen de dichtstbijzijnde wagen: <a href="{{R}}diensten/sleepdienst-in-de-buurt/">sleepdienst in de buurt</a>.</td></tr>
 </table></div>
 <h2>Wat geldt voor elke dienst</h2>
-<p><strong>Prijs vooraf.</strong> U hoort het bedrag voordat er iemand vertrekt. Wat de prijs bepaalt, leest u bij <a href="{{R}}tarieven/">tarieven</a>.</p>
-<p><strong>Geen abonnement.</strong> U betaalt per rit. U hoeft geen lid te zijn van een pechhulpclub. Meer daarover bij <a href="{{R}}kennisbank/sleepdienst-zonder-abonnement/">sleepdienst zonder abonnement</a>.</p>
-<p><strong>U kiest waar de auto heen gaat.</strong> Uw eigen garage, de dealer, een schadebedrijf of naar huis.</p>
-<p><strong>Op de snelweg eerst veiligheid.</strong> Staat de auto op een rijstrook, bel dan eerst 112 of Rijkswaterstaat. Lees <a href="{{R}}kennisbank/pech-op-de-snelweg/">wat u moet doen bij pech op de snelweg</a>.</p>
-<p>Sleepdienst nodig in uw stad? Bekijk <a href="{{R}}sleepdienst/">alle plaatsen</a> of ga direct naar <a href="{{R}}sleepdienst/groningen/">Groningen</a>, <a href="{{R}}sleepdienst/maastricht/">Maastricht</a>, <a href="{{R}}sleepdienst/nijmegen/">Nijmegen</a>, <a href="{{R}}sleepdienst/alkmaar/">Alkmaar</a>, <a href="{{R}}sleepdienst/terneuzen/">Terneuzen</a>, <a href="{{R}}sleepdienst/roosendaal/">Roosendaal</a>, <a href="{{R}}sleepdienst/delft/">Delft</a> of <a href="{{R}}sleepdienst/den-bosch/">Den Bosch</a>.</p>
+<p><strong>Prijs vooraf.</strong> Je hoort het bedrag voordat er iemand vertrekt. Wat de prijs bepaalt, lees je bij <a href="{{R}}tarieven/">auto slepen kosten</a>.</p>
+<p><strong>Geen abonnement.</strong> Je betaalt per rit. Je hoeft geen lid te zijn van een pechhulpclub. Meer daarover bij <a href="{{R}}kennisbank/sleepdienst-zonder-abonnement/">sleepdienst zonder abonnement</a>.</p>
+<p><strong>Je kiest waar de auto heen gaat.</strong> Je eigen garage, de dealer, een schadebedrijf of naar huis.</p>
+<p><strong>Op de snelweg eerst veiligheid.</strong> Staat de auto op een rijstrook, bel dan eerst 112 of Rijkswaterstaat. Lees <a href="{{R}}kennisbank/pech-op-de-snelweg/">wat je moet doen bij pech op de snelweg</a>.</p>
+<p>Sleepdienst nodig in je stad? Bekijk <a href="{{R}}sleepdienst/">alle plaatsen</a> of ga direct naar <a href="{{R}}sleepdienst/groningen/">Groningen</a>, <a href="{{R}}sleepdienst/maastricht/">Maastricht</a>, <a href="{{R}}sleepdienst/nijmegen/">Nijmegen</a>, <a href="{{R}}sleepdienst/alkmaar/">Alkmaar</a>, <a href="{{R}}sleepdienst/terneuzen/">Terneuzen</a>, <a href="{{R}}sleepdienst/roosendaal/">Roosendaal</a>, <a href="{{R}}sleepdienst/delft/">Delft</a> of <a href="{{R}}sleepdienst/den-bosch/">Den Bosch</a>.</p>
 </div></div></section>
 {{STEPS}}

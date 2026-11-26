@@ -1,5 +1,5 @@
 title: Caravan en camper transport: kosten en 24/7 hulp | Faster
-description: Wat kost camper of caravan transport? U hoort een vaste prijs vooraf. Campers tot 3.500 kg en lange caravans op een plateau van 8,5 meter, 24/7.
+description: Wat kost camper of caravan transport? Je hoort een vaste prijs vooraf. Campers tot 3.500 kg en lange caravans op een plateau van 8,5 meter, 24/7.
 label: Camper en caravan transport
 kind: dienst
 order: 5
@@ -11,12 +11,12 @@ lead: <p>Campers en caravans vervoeren doen we veel. Een camper met motorpech of
 ===MAIN===
 <section class="section"><div class="container two-col"><div class="prose">
 <h2>Waarom een lang plateau zo belangrijk is</h2>
-<p>Een camper is vaak 7 tot 7,5 meter lang, soms nog langer. Bovendien zit bij veel campers het meeste gewicht achterin: de garage met fietsen of een scooter, de watertank, een vast bed of een badkamer, en dat allemaal ver achter de achteras. Een caravan met de dissel erbij is ook langer dan u denkt.</p>
-<p>Op een gewoon plateau van 6 tot 6,5 meter steekt zo&rsquo;n camper of caravan ver achter uit, en ligt het zwaartepunt achter de as van de sleepwagen. Dan wordt de voorkant van de sleepwagen licht en stuurt hij slecht. Dat is niet veilig, voor u niet en voor de rest van het verkeer niet.</p>
+<p>Een camper is vaak 7 tot 7,5 meter lang, soms nog langer. Bovendien zit bij veel campers het meeste gewicht achterin: de garage met fietsen of een scooter, de watertank, een vast bed of een badkamer, en dat allemaal ver achter de achteras. Een caravan met de dissel erbij is ook langer dan je denkt.</p>
+<p>Op een gewoon plateau van 6 tot 6,5 meter steekt zo&rsquo;n camper of caravan ver achter uit, en ligt het zwaartepunt achter de as van de sleepwagen. Dan wordt de voorkant van de sleepwagen licht en stuurt hij slecht. Dat is niet veilig, voor je niet en voor de rest van het verkeer niet.</p>
 <p>Ons plateau is <strong>8,5 meter lang</strong> en we laden tot <strong>3.500 kilo</strong>. De camper of caravan staat er helemaal op, met het gewicht goed verdeeld, en wordt vastgezet met spanbanden.</p>
 <h2>Camper kapot</h2>
-<p>De meeste campers zijn gebouwd op een bestelbus, vaak een Fiat Ducato, en hebben dezelfde soort pech: de motor slaat af, de koppeling of de versnellingsbak geeft het op, of er brandt een rood lampje. Met een camper mag u dan niet verder rijden. Wij halen hem op en brengen hem naar een garage die campers repareert, naar de dealer of naar huis.</p>
-<p><strong>Gewicht:</strong> de meeste campers mag u met rijbewijs B rijden en wegen dan hooguit 3.500 kilo. Die kunnen wij laden, ook met de inrichting en de spullen erin. Het toegestane gewicht staat op het kentekenbewijs. Is uw camper zwaarder, zeg het dan bij het bellen.</p>
+<p>De meeste campers zijn gebouwd op een bestelbus, vaak een Fiat Ducato, en hebben dezelfde soort pech: de motor slaat af, de koppeling of de versnellingsbak geeft het op, of er brandt een rood lampje. Met een camper mag je dan niet verder rijden. Wij halen hem op en brengen hem naar een garage die campers repareert, naar de dealer of naar huis.</p>
+<p><strong>Gewicht:</strong> de meeste campers mag je met rijbewijs B rijden en wegen dan hooguit 3.500 kilo. Die kunnen wij laden, ook met de inrichting en de spullen erin. Het toegestane gewicht staat op het kentekenbewijs. Is je camper zwaarder, zeg het dan bij het bellen.</p>
 <h2>Caravan kapot</h2>
 <p>Een caravan met een kapotte as, een vastgelopen wiellager, een lekke band of een gebroken dissel kan niet meer achter een auto. Ook een caravan die aan een kapotte trekauto hangt, moet ergens heen. Op het plateau draaien de wielen niet mee en rust de caravan niet op zijn eigen as. Zo komt hij zonder extra schade aan.</p>
 <h2>Wanneer bellen mensen ons?</h2>
@@ -28,7 +28,7 @@ lead: <p>Campers en caravans vervoeren doen we veel. Een camper met motorpech of
 <li><strong>Geen trekauto of geen BE-rijbewijs</strong> om de caravan zelf te trekken.</li>
 <li><strong>Naar de werkplaats</strong> voor onderhoud, een vochtcontrole of een reparatie.</li>
 </ul>
-<h2>Zo bereidt u de camper of caravan voor</h2>
+<h2>Zo bereid je de camper of caravan voor</h2>
 <ul>
 <li>Sluit de ramen, het dakluik en de deuren, en klap de luifel in.</li>
 <li>Draai de gasfles dicht.</li>
@@ -45,11 +45,11 @@ lead: <p>Campers en caravans vervoeren doen we veel. Een camper met motorpech of
 </ul>
 <p>Een foto van de camper of caravan en de plek waar hij staat helpt ons om de rit goed in te schatten.</p>
 <h2>Wat kost het?</h2>
-<p>De prijs hangt af van de afstand, het voertuig en de situatie ter plaatse. U hoort de vaste prijs vooraf. Heeft u een camper- of caravanverzekering met pechhulp? Vraag dan eerst uw verzekeraar of het transport vergoed wordt.</p>
+<p>De prijs hangt af van de afstand, het voertuig en de situatie ter plaatse. Je hoort de vaste prijs vooraf. Heb je een camper- of caravanverzekering met pechhulp? Vraag dan eerst je verzekeraar of het transport vergoed wordt.</p>
 </div><aside class="side">
 <div class="price-card"><span>Camper en caravan</span><strong>Prijs vooraf</strong><p>Plateau 8,5 meter, tot 3.500 kg. Vaste prijs vooraf.</p><a class="btn btn-dark" href="{{PHONE_HREF}}">Bel {{PHONE}}</a></div>
 </aside></div></section>
-<section class="section white"><div class="container narrow"><h2>Prijs aanvragen voor een geplande rit</h2><p>Naar de stalling, de dealer of een nieuwe eigenaar? Vul het formulier in met de lengte en het gewicht, dan krijgt u een prijs.</p>{{FORM}}</div></section>
+<section class="section white"><div class="container narrow"><h2>Prijs aanvragen voor een geplande rit</h2><p>Naar de stalling, de dealer of een nieuwe eigenaar? Vul het formulier in met de lengte en het gewicht, dan krijg je een prijs.</p>{{FORM}}</div></section>
 ===FAQ===
 V: Past mijn camper op jullie plateau?
 A: Ons plateau is 8,5 meter lang en we laden tot 3.500 kilo. Daarop passen ook lange campers, waarbij veel gewicht achter de achteras zit. Geef de lengte en het gewicht van het kentekenbewijs door, dan weten we het zeker.
@@ -60,4 +60,4 @@ A: Ja. Met de lier trekken we de caravan op het plateau, ook als een wiel niet m
 V: Kunnen jullie de trekauto en de caravan allebei meenemen?
 A: Zeg het bij het bellen. Dan spreken we af hoe we beide het beste ophalen.
 V: Kunnen jullie de camper of caravan naar de stalling brengen?
-A: Ja. Naar de stalling, de camping, de dealer, het schadebedrijf of naar huis. U kiest de bestemming. Bij een stalling of camping vragen we de beheerder of we het terrein op mogen.
+A: Ja. Naar de stalling, de camping, de dealer, het schadebedrijf of naar huis. Je kiest de bestemming. Bij een stalling of camping vragen we de beheerder of we het terrein op mogen.

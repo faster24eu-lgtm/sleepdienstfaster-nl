@@ -1,12 +1,12 @@
 title: Privacy | Faster
-description: Hoe Faster omgaat met de gegevens die u ons stuurt via het formulier en de telefoon.
+description: Hoe Faster omgaat met de gegevens die je ons stuurt via het formulier en de telefoon.
 label: Privacy
 h1: Privacy
 cta: no
 ===MAIN===
 <section class="section"><div class="container narrow prose">
 <h2>Welke gegevens</h2>
-<p>Als u ons belt of het formulier invult, krijgen we uw naam, telefoonnummer, de locatie van uw voertuig, de bestemming en informatie over het voertuig. Die gebruiken we alleen om u te helpen, een prijs te geven en de rit uit te voeren en te factureren.</p>
+<p>Als je ons belt of het formulier invult, krijgen we je naam, telefoonnummer, de locatie van je voertuig, de bestemming en informatie over het voertuig. Die gebruiken we alleen om je te helpen, een prijs te geven en de rit uit te voeren en te factureren.</p>
 <h2>Het formulier</h2>
 <p>Het formulier wordt verstuurd via de dienst FormSubmit, die het bericht doorstuurt naar ons e-mailadres.</p>
 <h2>Bewaren</h2>
@@ -14,5 +14,5 @@ cta: no
 <h2>Cookies</h2>
 <p>Deze website plaatst geen cookies voor reclame of statistieken.</p>
 <h2>Vragen</h2>
-<p>Wilt u weten welke gegevens we van u hebben, of wilt u ze laten verwijderen? Neem contact op via het formulier op de <a href="{{R}}contact/">contactpagina</a> of bel ons.</p>
+<p>Wil je weten welke gegevens we van je hebben, of wil je ze laten verwijderen? Neem contact op via het formulier op de <a href="{{R}}contact/">contactpagina</a> of bel ons.</p>
 </div></section>

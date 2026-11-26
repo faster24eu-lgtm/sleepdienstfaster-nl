@@ -123,12 +123,12 @@ sub city_seo {
   my $title = "Sleepdienst $t 24/7 | Takeldienst en pechhulp";
   $title = "Sleepdienst $t 24/7 | Pechhulp" if length $title > 62;
   $p->{title} //= $title;
-  $p->{description} //= "Sleepdienst, takeldienst of pechhulp in $n nodig? Faster is vaak binnen 30 minuten bij u. 24/7, prijs vooraf, geen abonnement. Bel nu.";
+  $p->{description} //= "Sleepdienst, takeldienst of pechhulp in $n nodig? Faster is vaak binnen 30 minuten bij je. 24/7, prijs vooraf, geen abonnement. Bel nu.";
   $p->{h1}  //= "Sleepdienst $n";
   $p->{h1b} //= 'binnen 30 minuten*, prijs vooraf.';
   $p->{eyebrow} //= "24/7 &middot; geen abonnement &middot; prijs vooraf";
-  $p->{sub} //= "Auto stuk in $n? Bel nu. Een sleepwagen komt naar u toe, en u hoort de prijs voordat iemand vertrekt.";
-  $p->{intro} //= "Geen lidmaatschap, geen verrassing achteraf. Wij laden de auto op het plateau en brengen hem naar uw garage, naar huis of naar het adres dat u noemt.";
+  $p->{sub} //= "Auto stuk in $n? Bel nu. Een sleepwagen komt naar je toe, en je hoort de prijs voordat iemand vertrekt.";
+  $p->{intro} //= "Geen lidmaatschap, geen verrassing achteraf. Wij laden de auto op het plateau en brengen hem naar je garage, naar huis of naar het adres dat je noemt.";
 }
 
 # ---------------------------------------------------------------- helpers
@@ -150,7 +150,7 @@ sub faq_items {
 sub faq_html {
   my @f = @_;
   return '' unless @f;
-  my $h = qq{<section class="section white"><div class="container"><div class="section-head"><div><span class="eyebrow">Veelgestelde vragen</span><h2>Antwoorden voordat u belt</h2></div></div><div class="faq">};
+  my $h = qq{<section class="section white"><div class="container"><div class="section-head"><div><span class="eyebrow">Veelgestelde vragen</span><h2>Antwoorden voordat je belt</h2></div></div><div class="faq">};
   $h .= qq{<details><summary>$_->[0]</summary><div class="faq-a"><p>$_->[1]</p></div></details>} for @f;
   $h . qq{</div></div></section>};
 }
@@ -232,26 +232,26 @@ $slider
 </div>
 <figure class="hero-media">$pic<figcaption>Echte opdrachten, geen stockfoto&rsquo;s</figcaption></figure>
 </div>
-<div class="container"><p class="footnote">* Bij dringende oproepen vaak mogelijk, afhankelijk van uw locatie en het verkeer. U hoort bij het bellen hoe snel we er kunnen zijn.</p></div>
+<div class="container"><p class="footnote">* Bij dringende oproepen vaak mogelijk, afhankelijk van je locatie en het verkeer. Je hoort bij het bellen hoe snel we er kunnen zijn.</p></div>
 </section>
 };
 }
 
 my $USPS = <<'H';
 <section class="usp-band"><div class="container usp-grid">
-<div><strong>Snel bij u</strong><span>Bij spoed vaak binnen 30 minuten ter plaatse.</span></div>
-<div><strong>Scherpe vaste prijs</strong><span>U hoort de prijs vooraf, voordat we vertrekken. Geen verrassingen.</span></div>
-<div><strong>Geen abonnement</strong><span>Geen lidmaatschap of pechhulppas nodig. U betaalt per rit.</span></div>
-<div><strong>U kiest de bestemming</strong><span>Uw garage, uw huis, de dealer of een schadebedrijf.</span></div>
+<div><strong>Snel bij je</strong><span>Bij spoed vaak binnen 30 minuten ter plaatse.</span></div>
+<div><strong>Scherpe vaste prijs</strong><span>Je hoort de prijs vooraf, voordat we vertrekken. Geen verrassingen.</span></div>
+<div><strong>Geen abonnement</strong><span>Geen lidmaatschap of pechhulppas nodig. Je betaalt per rit.</span></div>
+<div><strong>Je kiest de bestemming</strong><span>Je garage, je huis, de dealer of een schadebedrijf.</span></div>
 </div></section>
 H
 
 my $STEPS = <<'H';
 <section class="section"><div class="container"><div class="section-head"><div><span class="eyebrow">Zo werkt het</span><h2>In drie stappen geholpen</h2></div><p>Geen ingewikkelde procedure. Eén telefoontje is genoeg.</p></div>
 <ol class="steps">
-<li><strong>Bel ons</strong><span>Vertel waar de auto staat, wat er aan de hand is en waar hij naartoe moet. Noem de straat, een herkenningspunt of het hectometerpaaltje, dan vinden we u meteen.</span></li>
-<li><strong>Vaste prijs vooraf</strong><span>U hoort direct wat de rit kost. Pas als u akkoord bent, vertrekt de sleepwagen.</span></li>
-<li><strong>Wij slepen, u rijdt mee</strong><span>De auto gaat veilig op het plateau en wordt vastgezet. Wij brengen hem naar het adres dat u kiest.</span></li>
+<li><strong>Bel ons</strong><span>Vertel waar de auto staat, wat er aan de hand is en waar hij naartoe moet. Noem de straat, een herkenningspunt of het hectometerpaaltje, dan vinden we je meteen.</span></li>
+<li><strong>Vaste prijs vooraf</strong><span>Je hoort direct wat de rit kost. Pas als je akkoord bent, vertrekt de sleepwagen.</span></li>
+<li><strong>Wij slepen, je rijdt mee</strong><span>De auto gaat veilig op het plateau en wordt vastgezet. Wij brengen hem naar het adres dat je kiest.</span></li>
 </ol></div></section>
 H
 
@@ -265,15 +265,15 @@ my $GALLERY = '<section class="section white"><div class="container"><div class=
 
 my $SAFETY = <<'H';
 <section class="section safety"><div class="container safety-grid">
-<div><span class="eyebrow">Staat u stil langs de weg?</span><h2>Eerst veiligheid,<br>dan Faster.</h2><p>Pech is vervelend, maar hulp is onderweg. Let tot die tijd op uw eigen veiligheid en die van uw passagiers.</p>
+<div><span class="eyebrow">Sta je stil langs de weg?</span><h2>Eerst veiligheid,<br>dan Faster.</h2><p>Pech is vervelend, maar hulp is onderweg. Let tot die tijd op je eigen veiligheid en die van je passagiers.</p>
 <ol class="safety-list"><li>Zet de alarmlichten aan.</li><li>Trek een veiligheidshesje aan.</li><li>Stap uit aan de kant van de vangrail.</li><li>Wacht achter de vangrail, niet bij de auto.</li></ol>
-<p class="safety-note">Staat de auto op de snelweg op een rijstrook? Bel eerst 112 of Rijkswaterstaat (0800-8002). <a href="{{R}}kennisbank/pech-op-de-snelweg/">Lees wat u moet doen bij pech op de snelweg</a>.</p></div>
+<p class="safety-note">Staat de auto op de snelweg op een rijstrook? Bel eerst 112 of Rijkswaterstaat (0800-8002). <a href="{{R}}kennisbank/pech-op-de-snelweg/">Lees wat je moet doen bij pech op de snelweg</a>.</p></div>
 <div class="quote-box"><strong>&ldquo;Voor elk probleem is een oplossing.&rdquo;</strong><p>Niet elke situatie is makkelijk, maar de duurste oplossing is niet altijd de beste. Wij kijken eerst wat er echt nodig is.</p><a class="btn btn-dark" href="{{PHONE_HREF}}">Bel {{PHONE}}</a></div>
 </div></section>
 H
 
 my $CTA = <<'H';
-<section class="cta-band"><div class="container cta-inner"><div><h2>Staat uw auto stil?</h2><p>Bel ons en zeg waar u staat. Dag en nacht, ook in het weekend.</p></div><div class="cta-actions"><a class="btn btn-dark" href="{{PHONE_HREF}}">Bel {{PHONE}}</a></div></div></section>
+<section class="cta-band"><div class="container cta-inner"><div><h2>Staat je auto stil?</h2><p>Bel ons en zeg waar je staat. Dag en nacht, ook in het weekend.</p></div><div class="cta-actions"><a class="btn btn-dark" href="{{PHONE_HREF}}">Bel {{PHONE}}</a></div></div></section>
 H
 
 sub form_html {
@@ -335,10 +335,10 @@ sub city_faq {
   my $p = shift;
   my $n = $p->{label};
   return (
-    ["Hoe snel is de sleepdienst in $n er?", "Bij spoed zijn we vaak binnen 30 minuten bij u, afhankelijk van waar u staat en het verkeer. Bij het bellen hoort u hoe snel we er kunnen zijn."],
-    ["Wat kost een sleepdienst in $n?", "De vaste prijs hangt af van de afstand, het voertuig en het tijdstip, en u hoort hem vooraf."],
-    ["Heb ik een abonnement nodig?", "Nee. U betaalt per rit, zonder lidmaatschap of pechhulppas."],
-    ["Waar brengen jullie mijn auto naartoe?", "Waar u wilt: uw eigen garage, uw huis, de dealer of een schadebedrijf."],
+    ["Hoe snel is de sleepdienst in $n er?", "Bij spoed zijn we vaak binnen 30 minuten bij je, afhankelijk van waar je staat en het verkeer. Bij het bellen hoor je hoe snel we er kunnen zijn."],
+    ["Wat kost een sleepdienst in $n?", "De vaste prijs hangt af van de afstand, het voertuig en het tijdstip, en je hoort hem vooraf."],
+    ["Heb ik een abonnement nodig?", "Nee. Je betaalt per rit, zonder lidmaatschap of pechhulppas."],
+    ["Waar brengen jullie mijn auto naartoe?", "Waar je wilt: je eigen garage, je huis, de dealer of een schadebedrijf."],
   );
 }
 
@@ -397,21 +397,21 @@ for my $out (sort keys %P) {
   if (($p->{kind} // '') eq 'city') {
     my $n = $p->{label};
     my @cheap = (
-      "Bel voor een prijsopgave: u hoort het bedrag voordat de wagen rijdt.",
-      "Wij werken zonder abonnement; de ritprijs hoort u vooraf en die staat vast.",
-      "Vergelijk gerust. U betaalt bij ons alleen de afgesproken rit, zonder verrassingen achteraf.",
+      "Bel voor een prijsopgave: je hoort het bedrag voordat de wagen rijdt.",
+      "Wij werken zonder abonnement; de ritprijs hoor je vooraf en die staat vast.",
+      "Vergelijk gerust. Je betaalt bij ons alleen de afgesproken rit, zonder verrassingen achteraf.",
     );
     my @cost = (
-      "U hoort de vaste prijs aan de telefoon voor we rijden; die hangt af van afstand, voertuig en tijdstip.",
+      "Je hoort de vaste prijs aan de telefoon voor we rijden; die hangt af van afstand, voertuig en tijdstip.",
       "Bel: we noemen het bedrag vooraf. Afstand, type auto en tijdstip bepalen de rit.",
-      "Geen verrassing achteraf: de sleepprijs hoort u voordat de wagen vertrekt.",
+      "Geen verrassing achteraf: de sleepprijs hoor je voordat de wagen vertrekt.",
     );
     my $slug = $p->{slug} // $n;
     my $ci = unpack("%32W*", $slug) % 3;
     my $ki = (length($slug) + unpack("%32W*", $slug)) % 3;
-    push @faq, ["Wat kost een sleepdienst in $n?", $p->{cost} // $cost[$ki]],
+    push @faq, ["Wat kost een sleepdienst in $n?", ($p->{cost} // $cost[$ki]) . q{ Meer uitleg: <a href="{{R}}tarieven/">auto slepen kosten</a>.}],
                ["Is er ook &rsquo;s nachts een takeldienst in $n?", $p->{night} // "Ja, dag en nacht, ook in het weekend. Geen abonnement nodig."];
-    push @faq, ["Zoekt u een goedkope sleepdienst in $n?", $cheap[$ci]] unless $p->{cost};
+    push @faq, ["Zoek je een goedkope sleepdienst in $n?", $cheap[$ci] . q{ Meer tips: <a href="{{R}}kennisbank/goedkope-sleepdienst/">goedkoop auto slepen</a>.}] unless $p->{cost};
   }
   $main .= faq_html(@faq);
   $main .= $CTA unless ($p->{cta} // '') eq 'no';
