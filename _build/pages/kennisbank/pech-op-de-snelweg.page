@@ -9,6 +9,13 @@ h1: Pech op de snelweg: wat moet u doen?
 lead: <p>Op de snelweg is pech gevaarlijk. Verkeer rijdt hard en dichtbij. Hieronder staat in welke volgorde u het beste kunt handelen, en wie u belt.</p>
 ===MAIN===
 <section class="section"><div class="container narrow prose">
+<h2>Wie moet je bellen bij pech op de snelweg?</h2>
+<div class="table-wrap"><table>
+<tr><th>Waar staat u?</th><th>Wie belt u?</th></tr>
+<tr><td>Gewonden, rook, brand of een auto midden op de weg</td><td><strong>112</strong></td></tr>
+<tr><td>Op een rijstrook, een open spitsstrook of een andere gevaarlijke plek, zonder gewonden</td><td><strong>Rijkswaterstaat: 0800-8002</strong> (gratis, dag en nacht)</td></tr>
+<tr><td>Veilig: in een pechhaven, op de vluchtstrook, op een parkeerplaats of na de afrit</td><td>Uw pechhulp of een sleepdienst. Zonder abonnement kunt u <a href="{{PHONE_HREF}}">Faster bellen op {{PHONE}}</a>.</td></tr>
+</table></div>
 <div class="note"><p><strong>Kort antwoord:</strong> breng uzelf eerst in veiligheid achter de vangrail. Staat de auto op een rijstrook of op een gevaarlijke plek, bel dan 112 of Rijkswaterstaat (0800-8002). Staat u veilig in een pechhaven, op de vluchtstrook of op een parkeerplaats, bel dan uw pechhulp of een sleepdienst. Zelf slepen met een touw mag op de snelweg niet.</p></div>
 <h2>1. Probeer door te rijden naar een veilige plek</h2>
 <p>Merkt u dat er iets mis is? Rijd dan als het kan door naar een pechhaven, een parkeerplaats of de afrit. Daar staat u veel veiliger dan op de vluchtstrook.</p>
@@ -16,7 +23,11 @@ lead: <p>Op de snelweg is pech gevaarlijk. Verkeer rijdt hard en dichtbij. Hiero
 <p>Zet de auto zo dicht mogelijk bij de vangrail of in de berm en draai de wielen naar de vangrail. Zet de alarmlichten aan. Werken die niet? Zet dan een gevarendriehoek op 30 meter achter de auto, alleen als dat veilig kan.</p>
 <h2>3. Uitstappen aan de kant van de vangrail</h2>
 <p>Trek een veiligheidshesje aan, stap uit aan de passagierskant en ga met iedereen achter de vangrail staan. Blijf niet in of naast de auto.</p>
-<h2>4. Wie belt u?</h2>
+<h2>4. Rijkswaterstaat bellen bij pech: wanneer en wat gebeurt er?</h2>
+<p>Het nummer 0800-8002 is van de verkeerscentrale van Rijkswaterstaat. U belt het als de auto op een rijksweg staat en u er niet zelf veilig mee weg kunt, maar er geen gewonden zijn. Is er wel direct gevaar, of weet u het niet zeker? Bel dan 112. De meldkamer zorgt dat de juiste hulp komt.</p>
+<p>Na uw telefoontje kan de centrale een rood kruis boven uw rijstrook zetten, een weginspecteur sturen en een berger laten komen. Die berger zet de auto op een veilige plek, vaak een parkeerplaats of een terrein in de buurt. Wat dat kost en wie het betaalt, hoort u van Rijkswaterstaat of uw verzekeraar. Daarna kiest u zelf wie de auto verder brengt.</p>
+<p>Praatpalen zijn langs de Nederlandse snelwegen grotendeels verdwenen. Bel dus met uw mobiele telefoon. Heeft u geen bereik of is uw batterij leeg, vraag het dan aan een andere weggebruiker, maar loop nooit over de weg.</p>
+<h2>Wie belt u in welke situatie?</h2>
 <div class="table-wrap"><table>
 <tr><th>Situatie</th><th>Bel</th></tr>
 <tr><td>Direct gevaar, gewonden, rook of brand</td><td><strong>112</strong></td></tr>
@@ -53,6 +64,16 @@ lead: <p>Op de snelweg is pech gevaarlijk. Verkeer rijdt hard en dichtbij. Hiero
 <p class="form-note">Bron: Rijkswaterstaat, &lsquo;Wat kun je doen als je pech krijgt?&rsquo; Controleer bij twijfel de actuele informatie op rijkswaterstaat.nl.</p>
 </div></section>
 ===FAQ===
+V: Wie moet je bellen bij pech op de snelweg?
+A: Bij gewonden, rook, brand of direct gevaar: 112. Staat de auto op een rijstrook of een andere onveilige plek: Rijkswaterstaat, 0800-8002. Staat u veilig in een pechhaven, op de vluchtstrook of een parkeerplaats: uw pechhulp of een sleepdienst.
+V: Moet ik 112 bellen bij pech op de snelweg?
+A: Alleen als er gewonden zijn, als er rook of brand is, of als u of de auto in direct gevaar bent. Zonder gevaar maar op een rijstrook belt u Rijkswaterstaat (0800-8002). Twijfelt u? Bel dan 112.
+V: Is het nummer van Rijkswaterstaat gratis?
+A: Ja. 0800-8002 is gratis en dag en nacht bereikbaar.
+V: Ik zie geen hectometerpaaltje. Wat geef ik dan door?
+A: Noem het wegnummer, de rijrichting en de laatste afrit of het laatste knooppunt dat u passeerde. Deel als het kan uw locatie via de telefoon.
+V: Heb ik een abonnement nodig om een sleepdienst te bellen?
+A: Nee. Bij Faster betaalt u per rit en hoort u de prijs vooraf. Lees meer bij <a href="{{R}}kennisbank/sleepdienst-zonder-abonnement/">sleepdienst zonder abonnement</a>.
 V: Mag ik zelf een sleepdienst naar de vluchtstrook laten komen?
 A: Staat u veilig, dan kunt u uw eigen pechhulp of een sleepdienst bellen. Staat de auto op een rijstrook of op een gevaarlijke plek, bel dan Rijkswaterstaat (0800-8002) of 112. Zij sturen hun eigen berger.
 V: Moet ik in de auto blijven zitten?
