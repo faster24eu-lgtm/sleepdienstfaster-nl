@@ -374,7 +374,10 @@ sub crumbs {
 sub business_ld {
   my $p = shift;
   my $area = ($p->{kind} // '') eq 'city' ? '{"@type":"City","name":"' . jstr($p->{label}) . '"}' : '{"@type":"Country","name":"Nederland"}';
-  return qq{<script type="application/ld+json">{"\@context":"https://schema.org","\@type":"AutomotiveBusiness","\@id":"$BASE/#business","name":"$NAME","url":"$BASE/","logo":"$BASE/assets/img/faster-truck.png","telephone":"+3197010229095","image":"$BASE/assets/img/faster-road-transport.jpg","priceRange":"€€","openingHours":"Mo-Su 00:00-23:59","areaServed":$area}</script>};
+  # Service list, as competitors that rank use (OfferCatalog). No prices: owner rule.
+  my $svc = join ',', map { my ($n, $u) = @$_; qq{{"\@type":"Offer","itemOffered":{"\@type":"Service","name":"$n","url":"$BASE/$u"}}} }
+    (['Sleepdienst', 'diensten/sleepdienst/'], ['Pechhulp', 'diensten/pechhulp/'], ['Berging', 'diensten/berging/'], ['Takeldienst', 'diensten/takeldienst/'], ['Elektrische auto slepen', 'diensten/elektrische-auto-slepen/'], ['Bestelbus slepen', 'diensten/bestelbus-slepen/'], ['Autotransport', 'diensten/autotransport/']);
+  return qq{<script type="application/ld+json">{"\@context":"https://schema.org","\@type":"AutomotiveBusiness","\@id":"$BASE/#business","name":"$NAME","url":"$BASE/","logo":"$BASE/assets/img/faster-truck.png","telephone":"+3197010229095","image":"$BASE/assets/img/faster-road-transport.jpg","priceRange":"€€","openingHours":"Mo-Su 00:00-23:59","areaServed":$area,"hasOfferCatalog":{"\@type":"OfferCatalog","name":"Diensten","itemListElement":[$svc]}}</script>};
 }
 
 my $LOGO = '<a class="brand" href="{{R}}"><img src="{{R}}assets/img/faster-truck.png" alt="Sleepdienst Faster logo" width="145" height="48"><span class="brand-text"><small>SLEEPDIENST</small><strong>FASTER</strong></span></a>';
