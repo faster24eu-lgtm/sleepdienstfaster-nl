@@ -214,3 +214,9 @@ Audit of all built pages: titles 30-60, descriptions 110-160, 1 h1, canonical = 
 
 ## 2026-11-26 (5) – competitor study
 google.nl top 10 "sleepdienst amsterdam": exact-match local domains (sleepdienst020amsterdam, amsterdamsleepdienst, autosleepdienstamsterdam), abcberging (40 yrs), autoservice24/destan (multi-city), bergnet.nl directory. "sleepdienst rotterdam": multi-city sites sleepdiensttotaal, topsleepdienst, takeldienstnederland (600–1850 words, generic), Sindy, Karas, Vreugdenhil. Content is not the gap (ours 1300–1400 words, more unique); they win on domain age/exact match, map pack, links, directories (bergnet.nl ranks in both SERPs). Borrowed: OfferCatalog/Service schema, "vast in modder/zand/sneeuw" on berging, PAA FAQs "kan je zomaar ANWB bellen" + "wat kost pech op de snelweg". Not borrowed: "vanaf €70" prices, WhatsApp, self-made AggregateRating.
+
+## 2026-11-26 — thin pages and weakest town pages
+- Expanded diensten/takeldienst (371→908 words), diensten/sleepdienst (501→921), ongeval (323→742), autoambulance (345→687), sleepdienst-in-de-buurt (308→701). New sections + 3–4 FAQ each. No prices.
+- Added 3 local paragraphs + 2 FAQ to tiel, veenendaal, delft, maastricht, rijswijk, den-bosch, roosendaal, zoetermeer: unique 49–54% → 60–62%, max overlap with any other town 14–17%.
+- Remaining shared text on town pages is the common blocks (steps, what-to-tell-us lists).
+- Note: when inserting text with perl, write non-ASCII as HTML entities (&euml;) to avoid double-encoding the .page files.
